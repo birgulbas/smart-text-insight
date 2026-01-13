@@ -11,28 +11,18 @@ This project was created as a learning-oriented step toward AI and NLP concepts 
 - Modular project structure
 - Virtual environment (venv) usage for dependency isolation
 
-## How It Works (Concept Overview)
-
-Unlike basic text analyzers that only count word frequency, this project uses TF-IDF (Term Frequency – Inverse Document Frequency).
-
-TF-IDF evaluates:
-- How important a word is within the text
-- How unique that word is compared to common language usage
-
-This allows the system to extract contextually meaningful keywords, not just the most repeated ones.
-
 ## Project Structure
 smart-text-insight/
 │
-├── main.py # Entry point of the application
-├── analysis.py # TF-IDF keyword extraction logic
-├── processing.py # Text preprocessing functions
-├── reading_text_file.py # File reading utility
-├── sample-text.txt # Sample input text
-├── requirements.txt # Project dependencies
-└── README.md # Project documentation
+├── main.py 
+├── analysis.py 
+├── processing.py 
+├── reading_text_file.py 
+├── sample-text.txt 
+├── requirements.txt 
+└── README.md 
 
-## Technologies Used
+## Used Technologies
 - Python 3.12+
 - scikit-learn
 - nltk
